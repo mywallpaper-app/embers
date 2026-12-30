@@ -13,7 +13,7 @@ export default defineAddon({
         shader: 'shaders/embers.wgsl',
         scale: 1,
         hdr: false,
-        instances: 420,
+        instances: 330,
         blend: 'alpha',
       },
     ],
